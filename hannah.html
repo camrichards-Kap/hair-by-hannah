@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>For Hannah · Hair by Hannah</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#F6F1EA" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1E1814" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%233B2E26'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-style='italic' font-size='30' fill='%23F6F1EA' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Jost:wght@400;500&family=Allura&display=swap" rel="stylesheet">
+<style>
+:root {
+  --cream: #F6F1EA; --linen: #ECE3D7; --cocoa: #3B2E26; --taupe: #6E5F53; --clay: #8C5A3A; --blush: #E8CFC3;
+  --line: rgba(59, 46, 38, .14); --ok: #3F6B4A;
+  --serif: "Cormorant Garamond", Georgia, serif; --sans: "Jost", system-ui, -apple-system, "Segoe UI", sans-serif; --script: "Allura", cursive;
+  --ease: cubic-bezier(.22, 1, .36, 1);
+  --shadow: 0 1px 2px rgba(59,46,38,.06), 0 8px 24px rgba(59,46,38,.08);
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --cream: #1E1814; --linen: #29211C; --cocoa: #F1E8DD; --taupe: #BBA999; --clay: #D9A47E; --blush: #4A3830; --line: rgba(241,232,221,.14); --ok: #9CCBA6;
+    --shadow: 0 1px 2px rgba(0,0,0,.3), 0 12px 32px rgba(0,0,0,.35); color-scheme: dark; }
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--cream); color: var(--cocoa); font: 400 17px/1.6 var(--sans); -webkit-font-smoothing: antialiased; }
+a { color: inherit; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 500; line-height: 1.1; margin: 0; text-wrap: balance; }
+p { margin: 0; text-wrap: pretty; }
+:focus-visible { outline: 2px solid var(--clay); outline-offset: 3px; border-radius: 6px; }
+.sr-only { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+.page { width: min(100% - 32px, 620px); margin: 0 auto; padding: 24px 0 calc(48px + env(safe-area-inset-bottom)); display: grid; gap: 40px; }
+header { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.brand { text-decoration: none; display: inline-flex; align-items: baseline; gap: 6px; padding: 8px 0; }
+.brand .by { font: italic 500 18px/1 var(--serif); color: var(--taupe); }
+.brand .s { font: 400 32px/.8 var(--script); transform: translateY(3px); }
+.private { font-size: 13px; color: var(--taupe); }
+
+.hi h1 { font-size: clamp(38px, 10vw, 52px); }
+.hi h1 em { font-style: italic; color: var(--clay); }
+.hi p { color: var(--taupe); margin-top: 10px; }
+
+.status { display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px; border-radius: 14px; background: var(--linen); margin-top: 18px; font-size: 15px; }
+.status .dot { flex: none; width: 10px; height: 10px; border-radius: 50%; margin-top: 7px; background: var(--clay); }
+.status.live .dot { background: var(--ok); }
+.status strong { font-weight: 500; }
+
+h2 { font-size: 30px; margin-bottom: 14px; }
+.sub { color: var(--taupe); font-size: 15px; margin: -6px 0 16px; }
+
+.actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.act { display: grid; gap: 2px; align-content: start; min-height: 88px; padding: 14px 16px; border-radius: 16px; text-decoration: none;
+  background: var(--linen); border: 1px solid var(--line); transition: transform .15s var(--ease), border-color .2s var(--ease); }
+.act:hover { border-color: var(--taupe); }
+.act:active { transform: scale(.97); }
+.act b { font: 500 21px/1.2 var(--serif); }
+.act span { font-size: 13px; color: var(--taupe); }
+.act.primary { background: var(--cocoa); color: var(--cream); border-color: var(--cocoa); }
+.act.primary span { color: var(--blush); }
+
+.day { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; counter-reset: d; }
+.day li { display: grid; grid-template-columns: 32px 1fr; gap: 12px; padding: 12px 0; border-top: 1px solid var(--line); }
+.day li::before { counter-increment: d; content: counter(d); width: 26px; height: 26px; border-radius: 50%; background: var(--blush); display: grid; place-items: center; font-size: 13px; font-weight: 500; margin-top: 1px; }
+.day b { font-weight: 500; }
+.day p { color: var(--taupe); font-size: 15px; }
+
+.replies { display: grid; gap: 10px; }
+.reply { padding: 14px 16px; border-radius: 14px; border: 1px solid var(--line); display: grid; gap: 10px; }
+.reply h3 { font: 500 16px/1.35 var(--sans); color: var(--clay); }
+.reply p { font-size: 15px; }
+.copy { justify-self: start; min-height: 44px; padding: 0 18px; border-radius: 999px; border: 1px solid var(--cocoa); background: transparent; color: var(--cocoa);
+  font: 500 14px/1 var(--sans); cursor: pointer; transition: background-color .2s var(--ease), transform .15s var(--ease); }
+.copy:hover { background: var(--linen); }
+.copy:active { transform: scale(.97); }
+
+.progress { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; font-size: 15px; color: var(--taupe); font-variant-numeric: tabular-nums; }
+.bar { flex: 1; height: 8px; border-radius: 99px; background: color-mix(in srgb, var(--cocoa) 14%, transparent); overflow: hidden; }
+.bar i { display: block; height: 100%; width: 0; background: var(--clay); border-radius: 99px; transition: width .4s var(--ease); }
+.part { font: 500 12px/1 var(--sans); letter-spacing: .18em; text-transform: uppercase; color: var(--taupe); margin: 22px 0 6px; }
+.task { border-top: 1px solid var(--line); }
+.task-row { display: grid; grid-template-columns: 44px 1fr auto; align-items: center; gap: 8px; }
+.task input { appearance: none; -webkit-appearance: none; width: 26px; height: 26px; margin: 9px; border-radius: 8px; border: 1.5px solid var(--taupe); background: var(--cream); cursor: pointer; display: grid; place-items: center; }
+.task input:checked { background: var(--cocoa); border-color: var(--cocoa); }
+.task input:checked::after { content: ""; width: 7px; height: 12px; border: solid var(--cream); border-width: 0 2px 2px 0; transform: translateY(-1px) rotate(45deg); }
+.task label { padding: 12px 0; cursor: pointer; font-weight: 500; line-height: 1.35; }
+.task.done label { color: var(--taupe); text-decoration: line-through; text-decoration-color: var(--line); }
+.time { font-size: 14px; color: var(--taupe); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.task details { margin: -8px 0 6px 52px; }
+.task summary { cursor: pointer; font-size: 15px; color: var(--clay); min-height: 44px; padding: 0 12px 0 0; display: inline-flex; align-items: center; }
+.task .how { font-size: 15px; color: var(--taupe); display: grid; gap: 6px; padding-top: 4px; }
+.task .how b { font-weight: 500; color: var(--cocoa); }
+.full-guide { margin-top: 14px; font-size: 14px; color: var(--taupe); }
+
+.mirror { display: grid; grid-template-columns: 150px 1fr; gap: 18px; align-items: center; padding: 18px; border-radius: 18px; background: var(--linen); }
+.mirror img { width: 150px; height: 150px; border-radius: 10px; background: #fff; }
+.mirror .btns { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.mirror p { font-size: 15px; color: var(--taupe); }
+.mirror strong { color: var(--cocoa); font-weight: 500; }
+@media (max-width: 420px) { .mirror { grid-template-columns: 1fr; justify-items: start; } }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 18px; border-radius: 999px; font: 500 14px/1 var(--sans);
+  text-decoration: none; border: 1px solid var(--cocoa); color: var(--cocoa); background: transparent; cursor: pointer; transition: transform .15s var(--ease), background-color .2s var(--ease); }
+.btn:hover { background: var(--cream); }
+.btn:active { transform: scale(.97); }
+.btn.solid { background: var(--cocoa); color: var(--cream); }
+
+footer { font-size: 13px; color: var(--taupe); border-top: 1px solid var(--line); padding-top: 18px; }
+.toast { position: fixed; left: 50%; bottom: calc(20px + env(safe-area-inset-bottom)); transform: translateX(-50%); background: var(--cocoa); color: var(--cream);
+  padding: 12px 18px; border-radius: 999px; font-size: 15px; box-shadow: var(--shadow); }
+.toast[hidden] { display: none; }
+
+/* printed mirror card */
+.card { display: none; }
+@media print {
+  body { background: #fff; color: #3B2E26; }
+  .page, .toast { display: none !important; }
+  .card { display: grid !important; justify-items: center; gap: 14px; text-align: center; margin: 1in auto; width: 4in; padding: .4in; border: 1px solid #ccc; border-radius: 18px; }
+  .card .s { font: 400 54px/1 var(--script); }
+  .card h2 { font: 500 30px/1.1 var(--serif); margin: 0; }
+  .card img { width: 2.4in; height: 2.4in; }
+  .card p { font: 400 14px/1.5 var(--sans); color: #6E5F53; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+</head>
+<body>
+<!-- Public but unlisted (noindex, not linked). Never put client names, numbers or anything private on this page. -->
+<div class="page">
+  <header>
+    <a class="brand" href="./"><span class="by">Hair by</span><span class="s">Hannah</span><span class="sr-only"> website</span></a>
+    <span class="private">Just for you · not on your site</span>
+  </header>
+
+  <main style="display:grid;gap:44px">
+    <section class="hi" aria-labelledby="hi-title">
+      <h1 id="hi-title">Hi Hannah. Here’s <em>your</em> home base.</h1>
+      <p>Bookings, your setup, and a few shortcuts. Save this page to your home screen: in Safari tap <b>Share → Add to Home Screen</b>.</p>
+      <div class="status" id="status" role="status"><span class="dot" aria-hidden="true"></span><p id="status-text">Checking whether online booking is live…</p></div>
+    </section>
+
+    <section aria-labelledby="go-title">
+      <h2 id="go-title">Shortcuts</h2>
+      <div class="actions">
+        <a class="act primary" href="https://app.cal.com/bookings/upcoming" target="_blank" rel="noopener"><b>My bookings</b><span>In Cal.com, your free booking app (after setup)</span></a>
+        <a class="act" href="https://calendar.google.com/calendar/u/0/r/day" target="_blank" rel="noopener"><b>My calendar</b><span>Google Calendar, today</span></a>
+        <a class="act" href="./?demo=stylist#book"><b>See your side</b><span>Demo of your calendar</span></a>
+        <a class="act" href="./#book"><b>My website</b><span>What clients see</span></a>
+      </div>
+    </section>
+
+    <section aria-labelledby="day-title">
+      <h2 id="day-title">How your day works</h2>
+      <ol class="day">
+        <li><div><b>A client books on your website.</b><p>They pick a service and an open time. Only open times show, never names.</p></div></li>
+        <li><div><b>Your phone buzzes.</b><p>The booking shows in the Cal.com app and in Google Calendar, with their phone number and notes.</p></div></li>
+        <li><div><b>Reminders go out on their own.</b><p>The client gets a confirmation right away and a reminder the day before (setup step 7).</p></div></li>
+        <li><div><b>Need time off? Put it in Google Calendar.</b><p>Lunch, the dentist, a day off: those times close on your website automatically.</p></div></li>
+        <li><div><b>Texts still come in.</b><p>Some people will text instead. Use the quick replies below.</p></div></li>
+      </ol>
+    </section>
+
+    <section aria-labelledby="rep-title">
+      <h2 id="rep-title">Quick replies</h2>
+      <p class="sub">Tap Copy, then paste into your text. Fill in the [brackets].</p>
+      <div class="replies" id="replies"></div>
+    </section>
+
+    <section aria-labelledby="setup-title">
+      <h2 id="setup-title">Your setup</h2>
+      <p class="sub">About 2 hours total, in any order you like. Ticks save on this phone.</p>
+      <div class="progress"><div class="bar" aria-hidden="true"><i id="bar"></i></div><span id="count" aria-live="polite">0 of 15 done</span></div>
+      <div id="tasks"></div>
+      <p class="full-guide">Everything’s free. If a button in Cal.com or Google looks a little different, pick the closest match or text Cam.</p>
+    </section>
+
+    <section aria-labelledby="mirror-title">
+      <h2 id="mirror-title">Mirror card and sharing</h2>
+      <div class="mirror">
+        <img src="images/qr-book.svg" alt="QR code that opens your booking page" width="150" height="150">
+        <div>
+          <p><strong>Book your next visit.</strong> Prints a 4-inch card for your mirror; clients scan it at your station. Scan it yourself first to check it opens your booking page.</p>
+          <div class="btns">
+            <button class="btn solid" type="button" onclick="window.print()">Print the mirror card</button>
+            <button class="btn" type="button" data-copy="https://camrichards-kap.github.io/hair-by-hannah/">Copy website link</button>
+            <a class="btn" href="hannah-richards.vcf" download>Save my contact card</a>
+          </div>
+        </div>
+      </div>
+      <p class="sub" style="margin-top:14px">Instagram: <b>Edit profile → Links → Add external link</b>, then paste your website link.</p>
+    </section>
+  </main>
+
+  <footer>This page isn’t linked from your website and asks search engines not to list it. It works even before online booking is live.</footer>
+</div>
+
+<div class="card" aria-hidden="true">
+  <span class="s">Hannah</span>
+  <h2>Book your next visit</h2>
+  <img src="images/qr-book.svg" alt="">
+  <p>Scan with your phone camera<br>or text (949) 306-6976</p>
+</div>
+
+<div class="toast" id="toast" role="status" hidden></div>
+
+<script>
+const REPLIES = [
+  ["With a client", "Hi, it’s Hannah! I’m with a client right now and will text you back as soon as I can. If you’re asking about color, a photo of your hair now and one you love helps a lot!"],
+  ["How much is it? (balayage, color, cuts)", "Hi [name]! Thanks for reaching out. The price depends on your hair’s length, thickness and what you’re going for, so I give a quote once I see your hair. Could you text me a photo of your hair now (natural light is best) and one of the look you want? I’ll get back to you with a ballpark and times. - Hannah"],
+  ["Anything this week?", "Hi [name]! I have [day/time] and [day/time] open this week. Which works better? And what are you looking to do: color, a cut, or both? - Hannah"],
+  ["Book online", "You can pick any open time here and I’ll confirm: https://camrichards-kap.github.io/hair-by-hannah/#book - Hannah"],
+  ["Ask for a review (after your Google profile is set up)", "Hi [first name], it was so good seeing you today! I’m really happy with how your [color / cut / blowout] turned out. If you have a minute, a Google review would mean a lot to me. It helps other people find me: [review link]. Thank you so much! - Hannah"],
+];
+
+const TASKS = [
+  ["Your accounts"],
+  ["google", "Pick the Google account you’ll use", "5 min", "Use your Gmail, or make a new free one just for hair.", "you can open Google Calendar on your phone."],
+  ["gcal", "Turn on Google Calendar notifications", "5 min", "Install the Google Calendar app and allow notifications.", "a test event for 5 minutes from now makes your phone buzz."],
+  ["cal", "Make your free Cal.com account", "10 min", "Go to cal.com → Sign up → Continue with Google. Pick a username like hairbyhannah. Choose the free plan; no card needed.", "cal.com/your-username opens with your name on it."],
+  ["connect", "Connect Google Calendar to Cal.com", "5 min", "Settings → Calendars. Turn on “check for conflicts” and add new bookings to your calendar. Set all-day days off to Busy, and add walk-ins to Google Calendar right away.", "a fake “Lunch” in Google Calendar makes that time disappear on your Cal.com page."],
+  ["Your services and hours"],
+  ["hours", "Set your hours: Mon–Sat, Sunday off", "5 min", "Availability → turn on Monday to Saturday with your real times, Sunday off.", "Sundays show no times."],
+  ["services", "Add your services, lengths and prices", "25 min", "Event types → one per service. Real length, a one-line description, your price when you’ve decided, the salon address, phone number as a booking question, a buffer after color, and a minimum notice. Tip: start with your top 3 services and turn on “Requires confirmation” for the first few weeks.", "every service shows with the right length."],
+  ["reminders", "Turn on reminders", "10 min", "Workflows → an email reminder 24 hours before, plus a text reminder (free for US numbers; skip it if Cal.com asks you to pay).", "both reminders are on for all services."],
+  ["policy", "Write your cancellation and late policy", "5 min", "Your call. Example to fill in: “Please give at least [___] hours’ notice to cancel or move…” Paste it into each service and text it to Cam.", "it shows on your booking page."],
+  ["Your phone"],
+  ["app", "Install the Cal.com app", "5 min", "Open app.cal.com in Safari, sign in, then Share → Add to Home Screen. (Or use the Cal.com app if you find it in the App Store.)", "the app shows your upcoming bookings."],
+  ["test", "Book yourself as a test", "5 min", "Open your Cal.com link like a client, book tomorrow with your own number.", "you get the confirmation, it’s in Google Calendar, your phone buzzes. Then cancel it."],
+  ["Go live"],
+  ["send", "Text Cam your booking link", "1 min", "Send your public link, https://cal.com/your-username (not an app.cal.com link). Cam pastes it into the website and publishes.", "the Book section on your website shows your real times."],
+  ["Get found"],
+  ["insta", "Put your website in your Instagram bio", "5 min", "Edit profile → Links → Add external link. Optional: Action buttons → Book, if it’s offered.", "tapping your bio link opens your website."],
+  ["gbp", "Google Business Profile", "20 min", "First: do you rent your chair or work for the salon? Renting → make a free profile at business.google.com. Employee → ask Salon Zinnia to feature you.", "Googling “Hair by Hannah San Clemente” finds you."],
+  ["reviews", "Start asking for reviews", "2 min each", "Text happy clients the same day (use the “Ask for a review” reply). Never offer a discount for one.", "your first review shows up."],
+  ["qr", "Put the QR card on your mirror", "5 min", "Print it from the section below. Scan it with your phone before you print.", "the card is up and the scan works."],
+];
+
+const store = (() => { try { return JSON.parse(localStorage.getItem("hbh-setup") || "{}"); } catch (e) { return {}; } })();
+const save = () => { try { localStorage.setItem("hbh-setup", JSON.stringify(store)); } catch (e) {} };
+const esc = (t) => t.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+document.getElementById("replies").innerHTML = REPLIES.map(([t, body], i) =>
+  `<div class="reply"><h3>${esc(t)}</h3><p>${esc(body)}</p><button class="copy" type="button" data-copy-i="${i}">Copy<span class="sr-only"> “${esc(t)}” reply</span></button></div>`).join("");
+
+const real = TASKS.filter((t) => t.length > 1);
+document.getElementById("tasks").innerHTML = TASKS.map((t) => t.length === 1
+  ? `<p class="part">${esc(t[0])}</p>`
+  : `<div class="task${store[t[0]] ? " done" : ""}" id="t-${t[0]}">
+      <div class="task-row"><input type="checkbox" id="c-${t[0]}" data-id="${t[0]}" ${store[t[0]] ? "checked" : ""}>
+        <label for="c-${t[0]}">${esc(t[1])}</label><span class="time">${esc(t[2])}</span></div>
+      <details><summary>How</summary><div class="how"><p>${esc(t[3])}</p><p><b>Done when:</b> ${esc(t[4])}</p></div></details>
+    </div>`).join("");
+function progress() {
+  const n = real.filter((t) => store[t[0]]).length;
+  document.getElementById("bar").style.width = (n / real.length * 100) + "%";
+  document.getElementById("count").textContent = n === real.length ? "All done. You’re set up!" : `${n} of ${real.length} done`;
+}
+document.getElementById("tasks").addEventListener("change", (e) => {
+  const id = e.target.dataset.id; if (!id) return;
+  store[id] = e.target.checked; save();
+  document.getElementById("t-" + id).classList.toggle("done", e.target.checked);
+  progress();
+});
+progress();
+
+const toast = document.getElementById("toast");
+let tt;
+function say(t) { toast.textContent = t; toast.hidden = false; clearTimeout(tt); tt = setTimeout(() => { toast.hidden = true; }, 2200); }
+async function copy(text) {
+  try { await navigator.clipboard.writeText(text); say("Copied"); }
+  catch (e) { const ta = document.createElement("textarea"); ta.value = text; document.body.appendChild(ta); ta.select(); try { document.execCommand("copy"); say("Copied"); } catch (e2) { say("Press and hold to copy"); } ta.remove(); }
+}
+document.addEventListener("click", (e) => {
+  const b = e.target.closest("[data-copy-i], [data-copy]"); if (!b) return;
+  copy(b.dataset.copy || REPLIES[Number(b.dataset.copyI)][1]);
+});
+
+/* Is online booking live? Read the one setting from the website itself. */
+(async () => {
+  const el = document.getElementById("status"), txt = document.getElementById("status-text");
+  try {
+    const html = await (await fetch("./index.html", { cache: "no-store" })).text();
+    const m = html.match(/const BOOKING_URL = "([^"]*)"/);
+    if (m && /^https:\/\/app\.cal\.com\//.test(m[1])) {
+      txt.innerHTML = "<strong>Check the booking link.</strong> The website has your Cal.com <em>admin</em> link. Send Cam your public link instead: it looks like cal.com/your-username.";
+    } else if (m && /^https:\/\//.test(m[1])) {
+      el.classList.add("live");
+      txt.innerHTML = `<strong>Online booking is live.</strong> Clients book at <a href="${esc(m[1])}" target="_blank" rel="noopener">${esc(m[1].replace(/^https:\/\//, ""))}</a>.`;
+    } else {
+      txt.innerHTML = "<strong>Online booking isn’t live yet.</strong> Your website shows a demo calendar and a text-to-book option. Finish the setup below and text Cam your link.";
+    }
+  } catch (e) {
+    txt.textContent = "Couldn’t check booking status right now. Open your website to see it.";
+  }
+})();
+</script>
+</body>
+</html>

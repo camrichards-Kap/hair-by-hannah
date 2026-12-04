@@ -1,8 +1,33 @@
-# Hair by Hannah Richards
+# Hair by Hannah
 
-> Hannah Richards is a hairstylist at Salon Zinnia, 641 Camino de los Mares, San Clemente, CA 92673. She specializes in custom blondes and lived-in color, and also does haircuts and layers, men's cuts, kids' cuts and blowouts. New clients welcome.
+> Hair by Hannah is the work of Hannah Richards, a hairstylist at Salon Zinnia, 641 Camino de los Mares, San Clemente, CA 92673. She specializes in balayage, custom blondes and lived-in color, and also does haircuts, men's cuts, kids' cuts and blowouts. New clients are welcome.
 
-- Days: Monday through Saturday (closed Sunday)
-- Book: text (949) 306-6976
+## Services
+- Balayage & blonding: highlights, balayage and brightening, tailored to your base and how often you want to come in
+- Lived-in color: soft, dimensional color for blondes, brondes and brunettes that grows out without a harsh line
+- Gloss & toner
+- Root touch-up
+- Haircut (layers, face-framing, trims or a big change)
+- Men's cut
+- Kids' cut
+- Blowout
+
+## Days
+Monday through Saturday. Closed Sunday.
+
+## Prices
+Not published. Price depends on hair length, thickness and goal. Clients text a photo for a ballpark before booking.
+
+## Booking and contact
+- Text or call: (949) 306-6976
 - Instagram: https://www.instagram.com/hairbyhannahrichards/
-- Website: https://camrichards-kap.github.io/hair-by-hannah/
+- Book online: https://camrichards-kap.github.io/hair-by-hannah/#book
+
+## Location
+Salon Zinnia, 641 Camino de los Mares, San Clemente, CA 92673 (a full salon with a lifestyle boutique). Close to Dana Point.
+
+## Pages
+- Home: https://camrichards-kap.github.io/hair-by-hannah/
+- Services: https://camrichards-kap.github.io/hair-by-hannah/#services
+- Recent work: https://camrichards-kap.github.io/hair-by-hannah/#work
+- FAQ: https://camrichards-kap.github.io/hair-by-hannah/#faq

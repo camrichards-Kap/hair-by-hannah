@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Richards;Hannah;;;
+FN:Hannah Richards
+ORG:Hair by Hannah
+TITLE:Hairstylist at Salon Zinnia
+TEL;TYPE=CELL,VOICE:+1-949-306-6976
+ADR;TYPE=WORK:;;641 Camino de los Mares;San Clemente;CA;92673;USA
+URL:https://camrichards-kap.github.io/hair-by-hannah/
+X-SOCIALPROFILE;TYPE=instagram:https://www.instagram.com/hairbyhannahrichards/
+NOTE:Text to book. Instagram @hairbyhannahrichards
+END:VCARD
